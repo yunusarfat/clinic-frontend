@@ -18,5 +18,4 @@ Demo accounts: `patient`, `reception`, `doctor`, `doctor2`, `lab`, `pathologist`
 ## Notes and limitations
 - Exported as a static site; all permissions are enforced by the API.
 - The sign-in token is kept in localStorage. An httpOnly cookie would be safer against script injection.
-- Some staff inputs use browser prompts; proper forms are future work.
 - There is no screen for creating sessions; use `POST /api/schedules`.
